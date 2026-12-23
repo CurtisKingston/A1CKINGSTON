@@ -109,3 +109,56 @@ a.menu-item-link {
     opacity: 1;
     visibility: visible;
 }
+
+/*------------------------------------------*/
+@media screen and (max-width: 1100px) {
+    header {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    header {
+        z-index: 5;
+    }
+    nav {
+        position: absolute;
+        background-color: rgb(0, 191, 255);
+        top: 62px;
+        width: 100vw;
+        left: 0;
+        z-index: -1;
+        transition: all 200ms;
+        transform: translateY(-100%);
+    }
+    .menu {
+        display: block;
+        padding: 20px;
+    }
+    .menu-item {
+        margin-right: 0;
+        margin-bottom: 1.5em;
+    }
+    .sub-menu {
+        position: static;
+        visibility: visible;
+        opacity: 1;
+        height: 0;
+        overflow: hidden;
+        padding: 0;
+    }
+    .has-submenu:hover .sub-menu {
+        height: auto;
+        padding: 10px;
+    }
+    .menu-item-link:after {
+        display: none;
+    }
+    nav.open {
+        transform: translateY(0);
+    }
+    .mobile-menu {
+        display: block;
+    }
+}
+
